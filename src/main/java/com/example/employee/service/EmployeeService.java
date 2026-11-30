@@ -41,6 +41,6 @@ public class EmployeeService {
                 e -> e.getId() == id
         );
 
-        return removed ? "Deleted successfully" : "Employee not found";
+        return removed ? "Deleted successfully" : "Emp not found";
     }
 }
